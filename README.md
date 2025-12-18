@@ -1,4 +1,4 @@
-# Patrick O. Conrad
+# Patrick Conrad
 
 Hi, I’m Patrick — a full-stack developer and data engineer focused on building tools, integrations, and automation systems that solve real business problems.
 
